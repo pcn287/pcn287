@@ -27,7 +27,7 @@ I am replacing manual Excel workflows with Python-based pipelines in the cloud. 
 
 ## Tech Stack
 
-Python · R · SQL · pandas · Databricks (Jobs, Delta, Unity Catalog) · Azure · Excel (legacy inputs) · Git
+Python · R · SQL · pandas · Ontologies & knowledge graphs · Databricks (Jobs, Delta, Unity Catalog) · Azure · Excel (legacy inputs) · Git
 
 ## Goals
 
@@ -41,6 +41,6 @@ Methane measurement and mitigation in cattle · Research data pipelines · Movin
 ## How to Reach Me
 
 - **Website:** [pcn287.github.io](https://pcn287.github.io)
-- **Email:** puchun.niu@gmail.com
+- **Email:** pn287@cornell.edu · puchun.niu@gmail.com
 - **LinkedIn:** [Puchun Niu](https://www.linkedin.com/in/puchunniu/)
 - **ORCID:** [0000-0001-6858-1284](https://orcid.org/0000-0001-6858-1284)
